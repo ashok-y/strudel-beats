@@ -1,0 +1,7 @@
+//https://www.youtube.com/watch?v=sefJz9biLCY&t=187s
+$:s("white!8").decay(sine.fast(2).mul(0.3)).gain(0.4).sometimesBy(0.1, x=>x.ply("2|4"))
+setCps(140/60/4)
+$:s("bd!16?".degradeBy(slider(0.588,0))).ribbon(40,2).n(irand(5).ribbon(0,2)).bank("tr909")._punchcard()
+
+$:s("sd").bank("tr909").beat("4,11" , 16)._punchcard()
+$: s("cp!16?").degradeBy(slider(0.458,0)).ribbon(19,2).gain(0.3)._punchcard()
